@@ -11,16 +11,15 @@ It uses a copy of the original code with small compatibility changes. That code 
 
 ## Hardware
 
-| | Ours | Paper |
+| | Mine | Paper |
 |---|---|---|
 | GPU | 1 x NVIDIA A100 80 GB | NVIDIA RTX 3090 24 GB |
-| Machine | Google Colab | Server with 4 x RTX 3090, AMD EPYC 7282, 252 GB RAM |
+
 
 ## Software
 
-| | Ours | Paper |
+| | Mine | Paper |
 |---|---|---|
-| Python | 3.12 | not stated |
 | PyTorch | 2.11.0 | 1.9.0 |
 | CUDA | 12.8 | 11.1 |
 | PyTorch Geometric | 2.8.1 | 1.7.2 |
@@ -32,14 +31,14 @@ GPU driver: 580.82.07.
 
 ## Results
 
-We used **Reddit2** because the Reddit download failed. The paper used Reddit.
-We ran each Table 3 experiment 3 times. The paper ran 10 times.
+I used **Reddit2** because the Reddit download failed. The paper used Reddit.
+I ran each Table 3 experiment 3 times. The paper ran 10 times.
 
 ### Accuracy and training speedup (paper Table 3)
 
 "Speedup" is training time without RSC divided by training time with RSC.
 
-| Dataset | Model | Paper | Paper + RSC | Paper speedup | Ours | Ours + RSC | Our speedup |
+| Dataset | Model | Paper | Paper + RSC | Paper speedup | Mine | Mine + RSC | Mine speedup |
 |---|---|---|---|---|---|---|---|
 | Reddit / Reddit2 | GCN | 95.33 | 95.13 | 1.47x | 95.32 ± 0.05 | 95.25 ± 0.03 | 1.42x |
 | Reddit / Reddit2 | GraphSAGE | 96.61 | 96.52 | 1.32x | 96.64 ± 0.05 | 96.59 ± 0.01 | 1.36x |
@@ -54,13 +53,13 @@ rerun cell, which uses the paper's budget.
 
 ### Speed of one backward sparse multiplication (paper Table 2)
 
-| Dataset | Paper SpMM | Our SpMM | Paper SpMM mean | Our SpMM mean |
+| Dataset | Paper SpMM | Mine SpMM | Paper SpMM mean | Mine SpMM mean |
 |---|---|---|---|---|
 | Reddit / Reddit2 | 11.6x | 14.34x | 5.92x | 14.74x |
 | Yelp | 3.49x | 5.24x | 1.75x | 5.15x |
 | ogbn-proteins | 2.89x | 10.89x | 8.26x | 15.82x |
 
-## In short
+##  shortly
 
 - Accuracy with RSC is close to the paper.
 - Training speedup is mostly smaller than in the paper.
