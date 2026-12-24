@@ -7,7 +7,7 @@ This is a course reproduction (CENG526, IZTECH) of the paper
 The original code is at https://github.com/zirui-ray-liu/RSC-ICML.
 
 The notebook [RSC_Colab_new.ipynb](RSC_Colab_new.ipynb) contains the Colab run and its output.
-It uses a copy of the original code with small compatibility changes. That code is not included here.
+It uses a copy of the original code with small compatibility changes. 
 
 ## Hardware
 
@@ -32,7 +32,7 @@ GPU driver: 580.82.07.
 ## Results
 
 I used **Reddit2** because the Reddit download failed. The paper used Reddit.
-I ran each Table 3 experiment 3 times. The paper ran 10 times.
+I ran each Table 3 experiment 3 times. The paper ran it 10 times.
 
 ### Accuracy and training speedup (paper Table 3)
 
@@ -47,10 +47,6 @@ I ran each Table 3 experiment 3 times. The paper ran 10 times.
 | ogbn-proteins | GraphSAGE | 76.09 | 76.30 | 1.60x | 76.55 ± 0.40 | 76.73 ± 0.25 | 1.50x |
 | ogbn-proteins | GCNII | 73.79 | 75.20 | 1.41x | 74.34 ± 0.36 | 75.27 ± 0.82 | 1.23x |
 
-Note: the summary cell in the notebook shows older GCNII + RSC results (95.96 and 69.45).
-Those runs used a smaller budget than the paper. The GCNII numbers above come from the later
-rerun cell, which uses the paper's budget.
-
 ### Speed of one backward sparse multiplication (paper Table 2)
 
 | Dataset | Paper SpMM | Mine SpMM | Paper SpMM mean | Mine SpMM mean |
@@ -61,6 +57,6 @@ rerun cell, which uses the paper's budget.
 
 ##  shortly
 
-- Accuracy with RSC is close to the paper.
+- Accuracy with RSC is close to that in the paper.
 - Training speedup is mostly smaller than in the paper.
-- The single operation speedup is larger than in the paper.
+- The single-operation speedup is larger than in the paper.
